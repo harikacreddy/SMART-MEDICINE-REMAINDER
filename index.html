@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d8f3ed">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-192.png"> 
+  <title>CareMate - Smart Medicine Reminder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">💊 CareMate</div>
+    <button class="small-btn" onclick="readWelcome()">🔊 Listen</button>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <p class="tagline">Your health, our priority ❤️</p>
+      <h1>Hello! Welcome to CareMate</h1>
+      <p>Your friendly companion for managing daily medicines.</p>
+      <div class="date" id="today"></div>
+    </section>
+  <section class="language-card">
+  <h2>🌍 Choose Your Language</h2>
+
+  <p>Select the language you understand:</p>
+
+  <select id="languageSelect" onchange="changeLanguage()">
+    <option value="en">English 🇬🇧</option>
+    <option value="kn">ಕನ್ನಡ 🇮🇳</option>
+    <option value="hi">हिंदी 🇮🇳</option>
+    <option value="te">తెలుగు 🇮🇳</option>
+    <option value="ta">தமிழ் 🇮🇳</option>
+  </select>
+
+  <button onclick="speakWelcome()">
+    🔊 Listen in Selected Language
+  </button>
+
+  <p id="languageMessage">
+    Your selected language will be used throughout the app.
+  </p>
+    </section>
+    <button class="voice-btn" onclick="startVoiceAssistant()">
+  🎤 Speak to CareMate
+  </button>
+
+  <p id="voiceResult">
+   Press the microphone and speak.
+  </p>
+    <section class="quick-actions">
+      <button onclick="showAddForm()">➕ Add Medicine</button>
+      <button onclick="toggleText()">🔎 Large Text</button>
+      <button onclick="toggleContrast()">🌗 High Contrast</button>
+    </section>
+
+    <section class="form-card" id="medicineForm">
+      <h2>💊 Add Your Medicine</h2>
+
+      <form id="addForm">
+        <label>Medicine name</label>
+        <input id="medicineName" required
+          placeholder="Enter medicine name">
+
+        <label>Medicine instructions</label>
+        <input id="instructions"
+          placeholder="Example: As prescribed by doctor">
+
+        <label>Reminder time</label>
+        <input type="time" id="medicineTime" required>
+
+        <label>Medicine photo (optional)</label>
+        <input type="file" id="medicinePhoto"
+          accept="image/*">
+
+        <button type="submit" class="add-btn">
+          Save Medicine ❤️
+        </button>
+      </form>
+    </section>
+
+    <section class="reminders">
+      <h2>⏰ Your Medicine Reminders</h2>
+      <div id="medicineList">
+        <p class="empty">No medicines added yet.</p>
+      </div>
+    </section>
+
+    <section class="history">
+      <h2>📖 Today's Medicine History</h2>
+      <div id="historyList">
+        <p>No completed reminders yet.</p>
+      </div>
+    </section>
+
+    <section class="support">
+      <h2>🌼 A Little Reminder</h2>
+      <p>
+        Take your medicines according to your
+        doctor's prescription. Your health matters!
+      </p>
+      <button onclick="speakMessage()">
+        🔊 Read This Message
+      </button>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>💚 CareMate | Caring Beyond Time</p>
+    <small>Designed for a healthier and happier tomorrow.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

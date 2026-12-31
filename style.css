@@ -1,0 +1,313 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #e0f7f1,
+    #f2eaff,
+    #fff4e6
+  );
+  color: #28433e;
+  min-height: 100vh;
+  transition: 0.3s;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: rgba(255,255,255,0.8);
+  box-shadow: 0 3px 15px #00000010;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #168b78;
+}
+
+button {
+  border: none;
+  padding: 14px 20px;
+  border-radius: 15px;
+  background: #168b78;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px #168b7835;
+}
+
+.small-btn {
+  font-size: 15px;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #168b78, #65c9ad);
+  color: white;
+  padding: 35px;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px #168b7830;
+  animation: appear 0.8s ease;
+}
+
+.welcome h1 {
+  font-size: 30px;
+  margin: 15px 0;
+}
+
+.welcome p {
+  line-height: 1.7;
+}
+
+.tagline {
+  font-size: 16px;
+}
+
+.date {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.form-card, .reminders, .history, .support {
+  background: rgba(255,255,255,0.92);
+  padding: 25px;
+  margin: 22px 0;
+  border-radius: 22px;
+  box-shadow: 0 5px 20px #52776b15;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #168b78;
+  font-size: 23px;
+}
+
+label {
+  display: block;
+  margin: 15px 0 8px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #c7ded6;
+  border-radius: 12px;
+  font-size: 17px;
+  background: #fafffd;
+}
+
+.add-btn {
+  width: 100%;
+  margin-top: 22px;
+}
+
+.medicine-card {
+  background: #f0faf6;
+  border-left: 6px solid #42b99c;
+  border-radius: 15px;
+  padding: 18px;
+  margin: 15px 0;
+  animation: appear 0.5s ease;
+}
+
+.medicine-card h3 {
+  color: #168b78;
+  margin-bottom: 10px;
+}
+
+.medicine-card img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-top: 12px;
+}
+
+.medicine-card button {
+  margin: 12px 5px 0 0;
+  font-size: 14px;
+}
+
+.taken {
+  background: #e6f5e8;
+  border-left-color: #4d9b57;
+}
+
+.empty {
+  color: #71847e;
+  padding: 10px;
+}
+
+.support {
+  background: linear-gradient(120deg, #fff2dc, #f5eaff);
+  text-align: center;
+  line-height: 1.8;
+}
+
+.support button {
+  margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  line-height: 1.8;
+  color: #55766d;
+}
+
+/* Accessibility options */
+
+.large-text {
+  font-size: 21px;
+}
+
+.large-text h1 {
+  font-size: 36px;
+}
+
+.large-text button,
+.large-text input {
+  font-size: 20px;
+}
+
+.high-contrast {
+  background: #101820;
+  color: white;
+}
+
+.high-contrast .form-card,
+.high-contrast .reminders,
+.high-contrast .history,
+.high-contrast .medicine-card {
+  background: #26343d;
+  color: white;
+}
+
+.high-contrast h2,
+.high-contrast .medicine-card h3 {
+  color: #a9f5dc;
+}
+
+.high-contrast input {
+  background: white;
+  color: black;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width: 600px) {
+  .container {
+    width: 94%;
+  }
+
+  .welcome {
+    padding: 25px;
+  }
+
+  .welcome h1 {
+    font-size: 25px;
+  }
+
+  .quick-actions button {
+    flex: 1 1 100%;
+  }
+
+  .header {
+    padding: 18px 5%;
+  }
+}
+.language-card {
+  background: linear-gradient(
+    135deg,
+    #e0f7f1,
+    #eee5ff,
+    #fff2df
+  );
+  padding: 25px;
+  border-radius: 22px;
+  margin: 22px 0;
+  box-shadow: 0 5px 20px #52776b20;
+  text-align: center;
+}
+
+.language-card h2 {
+  color: #168b78;
+  margin-bottom: 15px;
+}
+
+.language-card p {
+  margin: 12px 0;
+  line-height: 1.6;
+}
+
+.language-card select {
+  width: 100%;
+  padding: 15px;
+  border-radius: 12px;
+  border: 2px solid #168b78;
+  font-size: 18px;
+  background: white;
+  margin: 15px 0;
+}
+
+.language-card button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+body {
+  font-family: Arial, "Noto Sans Kannada",
+    "Noto Sans Devanagari", sans-serif;
+}
+.voice-btn {
+  background: linear-gradient(135deg, #168b78, #65c9ad);
+  width: 100%;
+  margin-top: 15px;
+  padding: 18px;
+  font-size: 19px;
+  border-radius: 18px;
+}
+
+#voiceResult {
+  margin-top: 15px;
+  padding: 15px;
+  background: #ffffff;
+  border-radius: 12px;
+  color: #168b78;
+  font-weight: bold;
+  min-height: 45px;
+}
